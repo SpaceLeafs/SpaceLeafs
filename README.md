@@ -1,4 +1,1 @@
-- 👋 Hi, I’m @SpaceLeafs
-- 👀 I’m interested in Games!
-- 🌱 I’m currently learning Javascript!
-- 😄 Pronouns: he/him
+👀 where you looking
